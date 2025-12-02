@@ -1,0 +1,176 @@
+.contacts{
+    position: absolute;
+    background-color: #1F1F1F;
+    top: 168px;
+    max-width: 680px;
+    width: 90%;
+    z-index: 2;
+}
+@media (max-width: 1200px) {
+    .contacts {
+        position: static;
+        max-width: 1080px;
+        width: 100%;
+    }
+}
+/* .contacts{
+    position: absolute;
+    top: 226px;
+    z-index: 2;
+    width: 90%;
+    max-width: 680px;
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+} */
+.contacts_content{
+    padding: 35px 128px 35px 64px;
+    
+/*     max-width: 680px; */
+}
+.contacts_content_32{
+    font-size: 32px;
+    /* margin: 17px 0px; */
+}
+.contacts_content_36{
+    font-size: 36px;
+    margin: 18px 0px;
+}
+.contacts_content_gr{
+    display: flex;
+    justify-content: space-between;
+    /* max-width: 464px; */
+    width: 100%;
+}
+.nav-link {
+    text-decoration: none;
+    transition: text-shadow 0.25s ease-in-out;
+}
+.nav-link:hover {
+    text-shadow: 2px 2px 0px #E35226;
+}
+.card_fix{
+    height: 320px;
+    margin: 0px;
+    overflow: hidden;
+
+}
+
+
+
+.shadow-lg {
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.form-control::placeholder {
+    color: #FAFAFA7F;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #E35226;
+    box-shadow: 0 0 4px #E35226;
+}
+
+.form-check-input:checked {
+    background-color: #E35226;
+    border-color: #E35226;
+}
+
+.form-check-label {
+    color: #FAFAFA;
+    font-size: 18px;
+}
+
+.btn-primary {
+    background-color: #E35226;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #E35226;
+}
+.form_fix{
+    /* padding-left: 14.6875%; 
+    padding-right: 14.6875%; 
+    padding-top: 10px; */
+    background-color: #1F1F1F; 
+    padding: 10px 14.6875% 60px 14.6875%; 
+    margin: 0px;
+}
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Скрывает части изображения, выходящие за пределы контейнера */
+    max-height: 650px;
+}
+
+.image-container img {
+    object-fit: cover; /* Изображение масштабируется и обрезается, чтобы заполнить контейнер */
+    width: 100%;
+    height: 100%;
+}
+@media (max-width: 992px) {
+    .image-container img {
+        height: 300px; /* Ограничиваем высоту на экранах с шириной меньше 992px */
+    }
+}
+
+/* Основной стиль чекбокса */
+.custom-checkbox {
+    appearance: none; /* Убираем стандартный стиль браузера */
+    width: 40px; /* Увеличенная ширина */
+    height: 40px; /* Увеличенная высота */
+    background-color: #1F1F1F; /* Цвет фона по умолчанию */
+    border: 3px solid transparent; /* Начальная обводка */
+    transition: all 0.3s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* Центровка содержимого */
+    cursor: pointer;
+    position: relative; /* Позиционирование для псевдоэлемента */
+    margin: 0px 31px 0px 0px;
+}
+
+/* Эффект наведения */
+.custom-checkbox:hover {
+    border-color: #FFB223; /* Обводка при наведении */
+}
+
+/* Состояние активного чекбокса */
+.custom-checkbox:checked {
+    background-color: #E35226; /* Фон при нажатии */
+    border-color: #E35226; /* Обводка совпадает с фоном */
+}
+
+/* Отображение галочки */
+.custom-checkbox:checked::after {
+    content: ""; /* Генерация галочки */
+    width: 18px; /* Ширина галочки */
+    height: 12px; /* Высота галочки */
+    border: solid #FAFAFA; /* Цвет галочки */
+    border-width: 0 0 4px 4px; /* Толщина линий */
+    transform: rotate(-45deg); /* Наклон для отображения галочки */
+    position: absolute; /* Позиционирование внутри чекбокса */
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg); /* Центрирование и наклон */
+    display: block; /* Убедитесь, что элемент отображается */
+}
+
+
+
+
+.hover-image {
+    height: 50%; 
+    width: 50%; 
+    object-fit: cover; 
+    object-fit: contain; 
+    display: block;
+    margin: 0 auto;
+}

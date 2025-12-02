@@ -1,0 +1,75 @@
+.full-width-background {
+    width: 100%;
+    height: 992px;
+    background-image: url("../Png/Main/8d8ce8ac0100e87a3643881d0eb333dd.jpeg");
+    background-size: cover;
+    background-position: left;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Mscreen {
+    width: 100%;
+    height: 868px;
+    margin: 60px;
+    background-image: url('../Png/Main/Без\ имени-2.png');
+    background-size: cover;
+    background-position: left;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.main_flex{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+}
+.qwe{
+    width: 100%;
+    min-height: 100px;
+    background-image: url("../Png/Main/qwe.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 7.5%;
+    flex-wrap: wrap;
+
+    /* overflow: hidden; */
+}
+.sq{
+    width: 106px;
+    height: 106px;
+    font-size: 96px;
+    font-weight: bold;
+    border: 4px solid #E35226;
+    color: #FAFAFA;
+    background-color: #0F0F0F;
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+}
+.sq_st{
+    width: 114px;
+    height: 114px;
+    padding: 25px 0px;
+}
+.sq_txt{
+    font-size: 46px;
+    font-weight: bold;
+    color: #FAFAFA;
+}
+.sq_content{
+    height: fit-content;
+    width: fit-content;
+    display: flex;
+    justify-content: space-between; 
+    flex-direction: column;
+    align-items: center;
+}
